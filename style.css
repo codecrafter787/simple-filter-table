@@ -1,0 +1,17 @@
+body {
+  font-family: Arial;
+  font-style: italic;
+  background: #3d99fc;
+  padding: 20px;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 15px;
+}
+
+th, td {
+  border: 1px solid #180707;
+  padding: 10px;
+}
